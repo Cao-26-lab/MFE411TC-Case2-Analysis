@@ -79,3 +79,11 @@ The dataset is used only for the MFE411TC coursework. Restricted raw data, confi
 10. Academic Integrity
 
 This repository supports an individual coursework submission. All analytical decisions, interpretations and conclusions should be critically checked by the author. Any permitted generative AI assistance should be declared according to the university and module requirements.
+
+Final Submission
+
+The final coursework notebook is:
+
+MFE411TC_Case2_CW2_Submission.ipynb
+
+This notebook contains the complete analysis and model evaluation.
