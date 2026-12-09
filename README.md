@@ -14,12 +14,12 @@ The project applies data analysis and machine learning techniques to identify in
 * Evaluate model performance using appropriate classification metrics.
 * Identify influential process variables using feature importance and permutation importance.
 * Conduct an ablation study to investigate the contribution of selected grinding-disc usage variables.
-* Evaluate model robustness using group-based cross-validation.
+* Evaluate model robustness using stratified cross-validation.
 
 3. Repository Contents
 
 File	Description
-MFE411TC_Case2_Final.ipynb	Python notebook containing data analysis, model development, evaluation and interpretation
+MFE411TC_Case2_CW2_Submission.ipynb	Python notebook containing data analysis, model development, evaluation and interpretation
 README.md	Project overview and execution instructions
 
 4. Dataset
@@ -48,7 +48,7 @@ pip install pandas numpy matplotlib scikit-learn
 1. Clone or download this repository.
 2. Obtain the authorised Cut.csv dataset through the permitted course materials.
 3. Place Cut.csv in the same directory as the notebook.
-4. Open MFE411TC_Case2_Final.ipynb using Jupyter Notebook or JupyterLab.
+4. Open MFE411TC_Case2_CW2_Submission.ipynb using Jupyter Notebook or JupyterLab.
 5. Run the notebook cells sequentially from top to bottom.
 
 7. Methods
@@ -64,7 +64,7 @@ The notebook includes:
 * Feature importance analysis
 * Permutation importance
 * Ablation study
-* Stratified Group K-fold cross-validation
+* Stratified K-fold cross-validation
 
 8. Reproducibility
 
